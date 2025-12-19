@@ -50,10 +50,10 @@ const QUIZ_LOCATIONS = [
     name: "Where is the Art and Design Center — D6?",
     bounds: {
       // rectangle around CSUN Art & Design Center
-      north: 34.2440,
-      south: 34.2435,
-      east: -118.5293,
-      west: -118.5299,
+      north: -118.531506,
+      south: 34.236881,
+      east: -118.527741,
+      west: 34.244236,
     },
   },
 ];
