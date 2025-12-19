@@ -1,48 +1,44 @@
-// =========================
 // QUIZ CONFIGURATION
-// =========================
 
 // Each location has:
 // - name: what shows in the question list
 // - bounds: {north, south, east, west} rectangle where a double-click is considered correct
-//
-// NOTE: These coordinates are JUST EXAMPLES.
-// Replace them with actual CSUN building rectangles.
+
 const QUIZ_LOCATIONS = [
   {
     name: "Where is the Bookstore?",
     bounds: {
-      north: 34.2408,
-      south: 34.2402,
-      east: -118.5300,
-      west: -118.5308,
+      north: 34.237771,
+      south: 34.237221,
+      east: -118.527654,
+      west: -118.528710,
     },
   },
   {
     name: "Where is Bayramian Hall?",
     bounds: {
-      north: 34.2405,
-      south: 34.2400,
-      east: -118.5280,
-      west: -118.5288,
+      north: 34.240706,
+      south: 34.239952,
+      east: -118.530130,
+      west: -118.531450,
     },
   },
   {
     name: "Where is Jacaranda Hall?",
     bounds: {
-      north: 34.2404,
-      south: 34.2398,
-      east: -118.5268,
-      west: -118.5276,
+      north: 34.241905,
+      south: 34.241018,
+      east: -118.527833,
+      west: -118.529491,
     },
   },
   {
     name: "Where is Manzanita Hall?",
     bounds: {
-      north: 34.2401,
-      south: 34.2395,
-      east: -118.5303,
-      west: -118.5311,
+      north: 34.237822,
+      south: 34.236882,
+      east: -118.529481,
+      west: -118.530661,
     },
   },
   {
@@ -50,10 +46,10 @@ const QUIZ_LOCATIONS = [
     name: "Where is the Art and Design Center — D6?",
     bounds: {
       // rectangle around CSUN Art & Design Center
-      north: -118.531506,
-      south: 34.236881,
-      east: -118.527741,
-      west: 34.244236,
+      north: 34.244205,
+      south: 34.242906,
+      east: -118.529374,
+      west: -118.530452,
     },
   },
 ];
@@ -68,17 +64,14 @@ let gameStarted = false;
 let startTime = null;
 let timerInterval = null;
 
-// =========================
 // INITIALIZE MAP
-// =========================
 
 function initMap() {
-  // Example center on CSUN campus (approx) – adjust as needed.
   const csunCenter = { lat: 34.2400, lng: -118.5290 };
 
   map = new google.maps.Map(document.getElementById("map"), {
     center: csunCenter,
-    zoom: 17,
+    zoom: 16.9,
     mapTypeId: "roadmap",
     disableDefaultUI: true,
     draggable: false,
@@ -95,9 +88,7 @@ function initMap() {
   map.addListener("dblclick", onMapDoubleClick);
 }
 
-// =========================
 // QUIZ LOGIC
-// =========================
 
 function onMapDoubleClick(e) {
   if (currentIndex >= QUIZ_LOCATIONS.length) {
@@ -165,9 +156,7 @@ function drawRectangle(bounds, color) {
   answerRectangles.push(rect);
 }
 
-// =========================
 // UI HELPERS
-// =========================
 
 function renderQuestions() {
   const listEl = document.getElementById("question-list");
@@ -224,9 +213,7 @@ function endGame() {
   summaryEl.textContent = `${correctCount} Correct, ${incorrectCount} Incorrect`;
 }
 
-// =========================
 // TIMER (EXTRA FEATURE)
-// =========================
 
 function startGameTimer() {
   startTime = performance.now();
