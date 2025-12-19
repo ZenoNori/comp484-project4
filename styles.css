@@ -1,0 +1,80 @@
+/* Basic page layout */
+body {
+  margin: 0;
+  font-family: "Georgia", serif;
+  background-color: #e0d1aa;
+}
+
+#container {
+  display: flex;
+  height: 100vh;
+}
+
+/* Left panel for questions & messages */
+#left-panel {
+  width: 30%;
+  padding: 20px;
+  box-sizing: border-box;
+  background-color: #e0d1aa;
+}
+
+#left-panel h1 {
+  margin-top: 0;
+  font-size: 24px;
+}
+
+#left-panel p {
+  margin-bottom: 10px;
+}
+
+/* Question buttons / text */
+#question-list {
+  margin-bottom: 20px;
+}
+
+.question-item {
+  background-color: #1a5c91;
+  color: white;
+  padding: 8px 10px;
+  margin-bottom: 5px;
+  cursor: default;
+  font-size: 14px;
+}
+
+/* Highlight the active question */
+.question-item.active {
+  font-weight: bold;
+}
+
+/* After a question is answered, mark as correct / incorrect */
+.question-item.correct {
+  background-color: #2a8a2a;
+}
+
+.question-item.incorrect {
+  background-color: #c0392b;
+}
+
+/* Status and summary text */
+#status {
+  font-size: 16px;
+  margin-top: 10px;
+  min-height: 24px;
+}
+
+#summary {
+  font-size: 24px;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+#timer {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+/* Map area */
+#map {
+  flex: 1;
+  height: 100vh;
+}

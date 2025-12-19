@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSUN Map Quiz</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="container">
+    <div id="left-panel">
+      <h1>Map Quiz</h1>
+      <p>Please double click on the map the location of:</p>
+
+      <div id="question-list">
+        <!-- Questions get rendered here by JavaScript -->
+      </div>
+
+      <div id="status">
+        <!-- Correct / incorrect messages go here -->
+      </div>
+
+      <div id="summary">
+        <!-- Final score goes here -->
+      </div>
+
+      <div id="timer">
+        Time: <span id="time-value">0.0</span> seconds
+      </div>
+    </div>
+
+    <div id="map"></div>
+  </div>
+
+  <!-- Your script file -->
+  <script src="script.js"></script>
+
+  <!-- Google Maps JS API  -->
+  <!-- Make sure Maps JavaScript API is enabled for your key in Google Cloud -->
+  <script
+    async
+    defer
+    src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCF6wiy1HiQUXYr-s8uayfR4c6_1ZlTPLM&callback=initMap">
+  </script>
+</body>
+</html>
